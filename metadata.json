@@ -1,0 +1,6 @@
+{
+  "name": "Гроссмейстер — Анализ шахматных партий",
+  "description": "Интеллектуальный разбор шахматных партий по PGN и FEN в стиле Chess.com с классификацией ходов (Бриллиант, Лучший, Ошибка, Зевок) и голосовой озвучкой в стиле великих гроссмейстеров.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
